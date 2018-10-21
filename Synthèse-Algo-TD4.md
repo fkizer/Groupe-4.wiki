@@ -1,0 +1,2 @@
+Aucun problème pour la réalisation de l'exercice challenge puisque la création de la pile revient à la même chose que la création de la liste du précédent exercice challenge.
+Aucun problème pour la compréhension de l'exercice.
