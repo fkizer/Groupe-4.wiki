@@ -1,0 +1,1 @@
+Des petites difficultés pour la compréhension de certaines parties du cours, mais qui dans l'ensemble n'ont pas vraiment dérangés pour la réalisation de l'exercice challenge.
