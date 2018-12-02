@@ -1,0 +1,1 @@
+Aucun problème pour la réalisation de l'exercice, ni pour la compréhension des différentes notions du cours nécessaire pour l'exercice.
