@@ -1,0 +1,2 @@
+Difficulté pour se rejoindre cette semaine pour la réalisation de l'exercice puisque nous avons eu le TD le vendredi, on a donc travaillé chacun de notre côté pour ensuite tout mettre en commun pour finaliser l'exercice.
+Dans l'ensemble, aucune difficulté pour la compréhension de cette partie du cours, ainsi qu'aucun problème pour la réalisation du programme.
